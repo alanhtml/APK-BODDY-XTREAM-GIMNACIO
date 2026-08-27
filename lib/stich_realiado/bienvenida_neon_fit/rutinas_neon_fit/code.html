@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&amp;family=Space+Grotesk:wght@400;700&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#2ae500",
+                    "surface-bright": "#323c2d",
+                    "on-secondary-fixed-variant": "#474746",
+                    "on-primary-fixed": "#022100",
+                    "inverse-surface": "#dae6d0",
+                    "surface-container-highest": "#2d3828",
+                    "on-surface-variant": "#baccb0",
+                    "tertiary-container": "#dfdddc",
+                    "on-primary-container": "#107100",
+                    "on-error-container": "#ffdad6",
+                    "on-error": "#690005",
+                    "on-secondary-container": "#b7b5b4",
+                    "on-primary": "#053900",
+                    "outline": "#85967c",
+                    "secondary": "#c8c6c5",
+                    "surface-container-lowest": "#071105",
+                    "secondary-fixed": "#e5e2e1",
+                    "inverse-on-surface": "#293324",
+                    "tertiary": "#fcf9f9",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "surface": "#0c1609",
+                    "primary": "#efffe3",
+                    "outline-variant": "#3c4b35",
+                    "on-tertiary-container": "#626161",
+                    "error": "#ffb4ab",
+                    "on-tertiary": "#303030",
+                    "surface-dim": "#0c1609",
+                    "on-primary-fixed-variant": "#095300",
+                    "error-container": "#93000a",
+                    "secondary-container": "#474746",
+                    "surface-variant": "#2d3828",
+                    "primary-container": "#39ff14",
+                    "surface-tint": "#2ae500",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "inverse-primary": "#106e00",
+                    "background": "#0c1609",
+                    "tertiary-fixed": "#e4e2e1",
+                    "surface-container": "#182214",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "surface-container-high": "#222d1e",
+                    "surface-container-low": "#141e11",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "primary-fixed": "#79ff5b",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-surface": "#dae6d0",
+                    "on-secondary": "#313030",
+                    "on-background": "#dae6d0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-md": "12px",
+                    "stack-lg": "24px",
+                    "stack-sm": "4px",
+                    "gutter": "16px",
+                    "container-margin": "20px",
+                    "unit": "8px",
+                    "section-gap": "40px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "data-point": ["Space Grotesk"],
+                    "label-caps": ["Space Grotesk"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "data-point": ["20px", {"lineHeight": "1", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #000000;
+            color: #dae6d0;
+            font-family: 'Inter', sans-serif;
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.3);
+        }
+        .neon-border {
+            border: 1px solid #2D2D2D;
+        }
+        .neon-border-focus:focus-within {
+            border-color: #39FF14;
+            box-shadow: inset 0 0 8px rgba(57, 255, 20, 0.2);
+        }
+        .active-tab-glow {
+            box-shadow: 0 -2px 10px rgba(57, 255, 20, 0.2);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-black text-on-background">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant flex justify-between items-center px-container-margin h-16 max-w-full">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-100 hover:bg-surface-container-high transition-colors p-2 rounded">
+<span class="material-symbols-outlined text-primary-container">menu</span>
+</button>
+<h1 class="font-headline-lg text-headline-lg-mobile italic tracking-tighter text-primary-container">NEON FIT</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="active:scale-95 duration-100 hover:bg-surface-container-high transition-colors p-2 rounded">
+<span class="material-symbols-outlined text-primary-container">notifications</span>
+</button>
+<button class="active:scale-95 duration-100 hover:bg-surface-container-high transition-colors p-2 rounded">
+<span class="material-symbols-outlined text-primary-container">person</span>
+</button>
+</div>
+</header>
+<main class="pt-20 pb-24 px-container-margin max-w-5xl mx-auto space-y-section-gap">
+<!-- Search & Filters -->
+<section class="space-y-stack-md">
+<div class="relative flex items-center bg-black border border-outline-variant rounded-lg px-4 py-3 neon-border-focus">
+<span class="material-symbols-outlined text-on-surface-variant mr-3">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md w-full placeholder-on-surface-variant" placeholder="Buscar rutinas..." type="text"/>
+</div>
+<div class="flex gap-stack-md overflow-x-auto pb-2 no-scrollbar">
+<button class="bg-primary-container text-black font-label-caps text-label-caps px-4 py-2 rounded-sm shrink-0 active:scale-95 transition-transform">FUERZA</button>
+<button class="bg-surface-container border border-outline-variant text-on-surface font-label-caps text-label-caps px-4 py-2 rounded-sm shrink-0 hover:border-primary-container transition-colors">CARDIO</button>
+<button class="bg-surface-container border border-outline-variant text-on-surface font-label-caps text-label-caps px-4 py-2 rounded-sm shrink-0 hover:border-primary-container transition-colors">RECOBRO</button>
+<button class="bg-surface-container border border-outline-variant text-on-surface font-label-caps text-label-caps px-4 py-2 rounded-sm shrink-0 hover:border-primary-container transition-colors">HIIT</button>
+<button class="bg-surface-container border border-outline-variant text-on-surface font-label-caps text-label-caps px-4 py-2 rounded-sm shrink-0 hover:border-primary-container transition-colors">YOGA</button>
+</div>
+</section>
+<!-- Featured Workout Hero -->
+<section>
+<h2 class="font-headline-md text-headline-md mb-stack-md text-primary-container">DESTACADO</h2>
+<div class="relative h-64 w-full rounded-xl overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover grayscale brightness-50 group-hover:scale-105 transition-transform duration-500" data-alt="A cinematic low-angle shot of a determined athlete performing intense physical training in a dimly lit, industrial-style gym. The scene is illuminated by sharp neon green laser lines that cut through atmospheric smoke, creating a high-energy, digital performance aesthetic. The athlete's skin glistens with sweat, emphasizing the intensity of the 'Full Body Blast' workout. The background features dark metal textures and minimalist high-tech equipment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWL8r_CWMMKgb0uc4Ix_2FVgyHj0N8W31GmbCUUhKWJxkAgqemfGskLOlchKogyHvFozDIKAfHOm78hxo-deT5tHwB2w8cjYXIcNXR9_i2zPfEHxiF051O6M0au5wfttmKQZDhLDTXkPMFpg0150-PZOfaB_FBwuGP9hqgzi9DM0A9aP-G-1ZPCMApPPLlnSWar99kaHDCPNtKZGiPvTlTNHPxZ8OfCrqcaOuMnwnq2vYZfm6m9AiRnB6roCmfzVzgG5ihJyS29g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-stack-lg w-full flex justify-between items-end">
+<div class="space-y-stack-sm">
+<div class="flex gap-2 mb-1">
+<span class="bg-primary-container text-black font-label-caps text-[10px] px-2 py-0.5 rounded-sm">AVANZADO</span>
+<span class="bg-surface-container-highest text-white font-label-caps text-[10px] px-2 py-0.5 rounded-sm">45 MIN</span>
+</div>
+<h3 class="font-display-lg text-headline-lg-mobile text-white uppercase leading-none">FULL BODY BLAST</h3>
+<p class="text-on-surface-variant font-body-md">Potencia pura y resistencia total.</p>
+</div>
+<button class="bg-primary-container text-black p-4 rounded-full neon-glow active:scale-90 transition-all">
+<span class="material-symbols-outlined font-bold">play_arrow</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Your Plan Section -->
+<section>
+<div class="flex justify-between items-center mb-stack-md">
+<h2 class="font-headline-md text-headline-md text-white">TU PLAN DE HOY</h2>
+<button class="text-primary-container font-label-caps text-label-caps hover:underline">VER TODO</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Routine Card 1 -->
+<div class="bg-surface-container border border-outline-variant p-container-margin rounded-lg flex items-center justify-between group hover:border-primary-container transition-colors">
+<div class="flex items-center gap-gutter">
+<div class="w-16 h-16 bg-surface-container-highest rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close up shot of heavy metal dumbbells on a dark rubber gym floor, accented by a single green neon light source from above. The aesthetic is clean, professional, and focuses on the power of heavy lifting. The lighting creates deep shadows and sharp metallic highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd6zRBZRlB1hvVbo9KNZfn2vECh--xeHBVmGkEod2aJZ3Fis-azlEZMXThmhNHpfKuQaELRhQkze79hroCf4VDPRiHv8N5JRZNClMXsnoIlILyAp9ZaEdqKh1yUxxB7mp0meIhUNcfJLrdI4E2ctNv_-BpHJeIQuj1IDLa6X5u2vUhdDHoY4hnHKSBqcb9DI8rFR2WiKb8hvULwjPw09E0e3dsHeL0hTQvlDz9FGX7XCJCSeNEhFYKL5MfRLRoKuQYToYkMdL6Bg"/>
+</div>
+<div class="space-y-stack-sm">
+<h4 class="font-headline-md text-body-lg text-white">Power Lifting A</h4>
+<div class="flex items-center gap-stack-md text-on-surface-variant">
+<span class="font-data-point text-label-caps">50 MIN</span>
+<span class="font-data-point text-label-caps">420 KCAL</span>
+</div>
+</div>
+</div>
+<button class="text-primary-container group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">play_circle</span>
+</button>
+</div>
+<!-- Routine Card 2 -->
+<div class="bg-surface-container border border-outline-variant p-container-margin rounded-lg flex items-center justify-between group hover:border-primary-container transition-colors">
+<div class="flex items-center gap-gutter">
+<div class="w-16 h-16 bg-surface-container-highest rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A modern digital timer showing bright green numbers against a matte black surface in a high-tech gym setting. The surrounding area is blurred, emphasizing the concept of time and precision in workout routines. Minimalist and sleek styling consistent with a cyber-minimalism aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtEylAZJQ0EzD9KiXfonZPoe8r1QZZNnzlpwnF1YsSe47bjQZ39F5F8yoODQbsbooKxqGGT6p4HBwzaXVZwBI7b4_NtI9o3uauQy8Q4gkB1-lZyKBLS4ZifvW6UAG6CD4a-S80phg94B5KiS9NT_SYgrpH4L6JyDZiVOi6lTR67K_8DiunRBObInOOH4qdHFPVbrBHuJqpW7SyNqqgyi1QhcnGkEiXlUSkDuARL6UZjI9duRCm643Z4A1EnbWHcoVVv-6yHM01aA"/>
+</div>
+<div class="space-y-stack-sm">
+<h4 class="font-headline-md text-body-lg text-white">HIIT Core Burn</h4>
+<div class="flex items-center gap-stack-md text-on-surface-variant">
+<span class="font-data-point text-label-caps">20 MIN</span>
+<span class="font-data-point text-label-caps">280 KCAL</span>
+</div>
+</div>
+</div>
+<button class="text-primary-container group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">play_circle</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Library Section -->
+<section class="pb-8">
+<h2 class="font-headline-md text-headline-md mb-stack-md text-white">BIBLIOTECA</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<!-- Category Card -->
+<div class="bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col group active:opacity-80">
+<div class="h-32 bg-surface-container-highest relative">
+<img class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity" data-alt="A detailed, anatomical-style visualization of upper body muscles, highlighted with neon green glowing outlines on a dark silhouette background. This represents a chest and shoulder focused training module in a high-tech, digital fitness interface. The look is analytical and high-performance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANK6hCosSRlELAEDQ4SYmwxzIr2gWN0DqbvLQG676ZBHkHSh9QwW8ZRPBrJQamyJLqObmJGSrr3wKd9ocx8EOIcNz8LYFWV_dwe-yvx5N0mX4kl3niGwwvWp_0E90nb8T5ymetYYzOb6-V3vBzEq_3Zus6sjqa9N3fZYazL3VZYEWsyHVEYq0ns-nBrjO1OJmkJV-4Zon64i3jtIYb1d6iilpXdq7UBFlFZsbgiXFfOWYydAce3bcG8AAWLm-I9tFD3eydjlGEEA"/>
+<div class="absolute inset-0 bg-black/40"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="font-label-caps text-label-caps text-white text-center px-2">PECHO Y HOMBROS</span>
+</div>
+</div>
+<div class="p-3 bg-surface-container-high flex justify-between items-center">
+<span class="text-[10px] font-label-caps text-on-surface-variant">12 RUTINAS</span>
+<span class="material-symbols-outlined text-primary-container text-sm">arrow_forward</span>
+</div>
+</div>
+<!-- Category Card 2 -->
+<div class="bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col group active:opacity-80">
+<div class="h-32 bg-surface-container-highest relative">
+<img class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity" data-alt="Powerful legs mid-stride on a dark treadmill, with motion blur and sharp neon green lighting hitting the textures of high-performance athletic footwear and the treadmill surface. The overall mood is fast-paced, focused on cardiovascular endurance and lower body strength." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBLjGmSvFnoVr4w6hE9XX7XUdlMTmTbzIeXix6ANHB5nH8pjhPXeMXrsvrogdGZnMlsfMCrQmaCJVJtZNHzIYg3xRRn063EQedsQA2racA3BYJ9_wW2zyvwTfoEzMj7JD7ZIWmyAHkQdsZ7CLSaT9PUejSxS-fku85yYRC4eGn9XUq8IWf-CKNfVTVInnpHu7XNvMWznJum6yfAUs0idKa9iINjJcBIMYOWui5uOhVhJaFYx6z8wXNtkmHuI19BuQCEhZYcKUWjA"/>
+<div class="absolute inset-0 bg-black/40"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="font-label-caps text-label-caps text-white text-center px-2">PIERNAS &amp; GLÚTEO</span>
+</div>
+</div>
+<div class="p-3 bg-surface-container-high flex justify-between items-center">
+<span class="text-[10px] font-label-caps text-on-surface-variant">18 RUTINAS</span>
+<span class="material-symbols-outlined text-primary-container text-sm">arrow_forward</span>
+</div>
+</div>
+<!-- Category Card 3 -->
+<div class="bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col group active:opacity-80">
+<div class="h-32 bg-surface-container-highest relative">
+<img class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity" data-alt="A focused close-up of an athlete's core muscles during an intense plank exercise. The lighting is moody with dark shadows and vibrant neon green accents tracing the abdominal definitions. The environment is a professional, minimalist training lab designed for maximum concentration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdXsdnQlpuZZQog6gKE4cjZjzdZphB2YXItlrYolsGJu3C8w6iCJzaqt7mpQx5GfGyhqTlqvI2d-2Q2FrW8EKFSjtfImK_fd0QRP2sUJu-ERdSsCY0ShVbgr3O5x1kFdcTX7mku6UBLlmLFkAkYxeq2fYnrMaAsTo7gYj2IVzXb0ZxtJUxGLXMul9PCvWjmjfhYdlsfWhKtg-bgjDLLHuWhTJRG6P1Lpj3WAHhZKM9zZDApA6XU9xtDwQiV9u5iV9APkwiW817QA"/>
+<div class="absolute inset-0 bg-black/40"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="font-label-caps text-label-caps text-white text-center px-2">ABDOMINALES</span>
+</div>
+</div>
+<div class="p-3 bg-surface-container-high flex justify-between items-center">
+<span class="text-[10px] font-label-caps text-on-surface-variant">8 RUTINAS</span>
+<span class="material-symbols-outlined text-primary-container text-sm">arrow_forward</span>
+</div>
+</div>
+<!-- Category Card 4 -->
+<div class="bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col group active:opacity-80">
+<div class="h-32 bg-surface-container-highest relative">
+<img class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity" data-alt="A calm but intense scene of an athlete stretching in a dark gym, with a single, sharp beam of neon green light cutting across their back. The composition emphasizes flexibility and recovery within a high-octane performance context. Deep blacks and high contrast define the visual space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYJhktZje-94Y9JJc8wJRlfPAq_je7UrsGhG7lhfLcD7kYwG_nNwP2NZd47OWicob56e6pMHAAd1RKJRUXo553_k_oABO8AJGFrRH_dWalNbxjCYJpSv9O7DMFniaVN-X4swsH3eH6p0WBVp8YPJRGLtL4AK2HxUqz7W_VTID3jZ7dsB26Yg97R9rilJ1Egbr75qLt8S3ZAMOx1grbnMuKG5802ZLSXMgQU1MO-5WHGWHC4medKEaiTb0Kr869-Ym9pMMZ14e2bA"/>
+<div class="absolute inset-0 bg-black/40"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="font-label-caps text-label-caps text-white text-center px-2">MOVILIDAD</span>
+</div>
+</div>
+<div class="p-3 bg-surface-container-high flex justify-between items-center">
+<span class="text-[10px] font-label-caps text-on-surface-variant">10 RUTINAS</span>
+<span class="material-symbols-outlined text-primary-container text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface-container border-t border-outline-variant flex justify-around items-center h-20 px-gutter pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-unit hover:text-primary transition-all active:opacity-80" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-label-caps mt-1">HOME</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary-container border-t-2 border-primary-container pt-unit hover:text-primary transition-all active:opacity-80 active-tab-glow" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+<span class="font-label-caps text-label-caps mt-1">WORKOUTS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-unit hover:text-primary transition-all active:opacity-80" href="#">
+<span class="material-symbols-outlined">monitoring</span>
+<span class="font-label-caps text-label-caps mt-1">PROGRESS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-unit hover:text-primary transition-all active:opacity-80" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-label-caps text-label-caps mt-1">CLASSES</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-unit hover:text-primary transition-all active:opacity-80" href="#">
+<span class="material-symbols-outlined">card_membership</span>
+<span class="font-label-caps text-label-caps mt-1">MEMBERSHIP</span>
+</a>
+</nav>
+</body></html>

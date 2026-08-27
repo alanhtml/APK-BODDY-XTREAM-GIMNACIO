@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "175646133996",
+    "project_id": "bodyxtream",
+    "storage_bucket": "bodyxtream.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175646133996:android:4dbad2569b90931bb89fc9",
+        "android_client_info": {
+          "package_name": "com.example.bodyxtream"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "175646133996-urt53tekdg6lu3oeno9ij9dscbdlpdun.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIKbkrLvLhnFzBzkKvIrMHbaf-j358MYA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "175646133996-urt53tekdg6lu3oeno9ij9dscbdlpdun.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

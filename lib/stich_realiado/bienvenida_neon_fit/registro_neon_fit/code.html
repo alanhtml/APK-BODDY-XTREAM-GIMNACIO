@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;family=Space+Grotesk:wght@700&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#dae6d0",
+                    "surface-variant": "#2d3828",
+                    "primary-fixed-dim": "#2ae500",
+                    "on-primary-fixed-variant": "#095300",
+                    "surface-bright": "#323c2d",
+                    "tertiary-container": "#dfdddc",
+                    "primary-fixed": "#79ff5b",
+                    "on-primary-fixed": "#022100",
+                    "secondary": "#c8c6c5",
+                    "tertiary-fixed": "#e4e2e1",
+                    "on-surface": "#dae6d0",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-tertiary-container": "#626161",
+                    "on-background": "#dae6d0",
+                    "surface-container": "#182214",
+                    "secondary-container": "#474746",
+                    "on-error": "#690005",
+                    "outline-variant": "#3c4b35",
+                    "on-primary": "#053900",
+                    "primary-container": "#39ff14",
+                    "surface-container-highest": "#2d3828",
+                    "background": "#0c1609",
+                    "secondary-fixed": "#e5e2e1",
+                    "surface-container-low": "#141e11",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "on-error-container": "#ffdad6",
+                    "outline": "#85967c",
+                    "on-surface-variant": "#baccb0",
+                    "inverse-on-surface": "#293324",
+                    "tertiary": "#fcf9f9",
+                    "on-secondary": "#313030",
+                    "primary": "#efffe3",
+                    "on-secondary-fixed-variant": "#474746",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "error-container": "#93000a",
+                    "on-tertiary": "#303030"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "gutter": "16px",
+                    "stack-sm": "4px",
+                    "stack-md": "12px",
+                    "section-gap": "40px",
+                    "container-margin": "20px",
+                    "stack-lg": "24px"
+            },
+            "fontFamily": {
+                    "data-point": ["Space Grotesk"],
+                    "label-caps": ["Space Grotesk"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "display-lg": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "data-point": ["20px", {"lineHeight": "1", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #000000;
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.3);
+        }
+        .neon-border-glow:focus-within {
+            box-shadow: inset 0 0 8px rgba(57, 255, 20, 0.2), 0 0 12px rgba(57, 255, 20, 0.1);
+        }
+        .bg-void { background-color: #000000; }
+        .bg-surface-card { background-color: #1A1A1A; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-void text-on-surface min-h-screen flex flex-col font-body-md">
+<!-- Top App Bar (Shared Component Logic) -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface border-b border-outline-variant flex justify-between items-center px-container-margin h-16">
+<div class="flex items-center">
+<span class="font-headline-lg text-headline-lg-mobile italic tracking-tighter text-primary-container dark:text-primary-container">NEON FIT</span>
+</div>
+<div class="flex items-center space-x-gutter">
+<button class="text-on-surface-variant hover:bg-surface-container-high transition-colors p-2 rounded-full active:scale-95 duration-100">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center pt-24 pb-12 px-container-margin">
+<div class="w-full max-w-md">
+<!-- Hero Header Section -->
+<div class="mb-stack-lg text-center">
+<div class="inline-block mb-stack-md">
+<span class="material-symbols-outlined text-primary-container text-[48px]" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tighter uppercase mb-stack-sm">CREAR CUENTA</h1>
+<p class="font-body-md text-on-surface-variant">Únete a la élite del rendimiento digital.</p>
+</div>
+<!-- Registration Form Card -->
+<div class="bg-surface-card border border-outline-variant p-gutter rounded-lg neon-glow">
+<form class="space-y-stack-lg">
+<!-- Username Field -->
+<div class="space-y-stack-sm">
+<label class="font-label-caps text-label-caps text-on-surface-variant block uppercase">Usuario</label>
+<div class="relative flex items-center bg-void border border-outline-variant focus-within:border-primary-container neon-border-glow transition-all rounded">
+<span class="material-symbols-outlined absolute left-3 text-outline">person</span>
+<input class="w-full bg-transparent border-none focus:ring-0 py-3 pl-11 pr-4 text-on-surface placeholder:text-outline/50 font-body-md" placeholder="Atleta01" type="text"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-stack-sm">
+<label class="font-label-caps text-label-caps text-on-surface-variant block uppercase">Contraseña</label>
+<div class="relative flex items-center bg-void border border-outline-variant focus-within:border-primary-container neon-border-glow transition-all rounded">
+<span class="material-symbols-outlined absolute left-3 text-outline">lock</span>
+<input class="w-full bg-transparent border-none focus:ring-0 py-3 pl-11 pr-11 text-on-surface placeholder:text-outline/50 font-body-md" placeholder="••••••••" type="password"/>
+<button class="absolute right-3 text-outline hover:text-primary-container" type="button">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</div>
+</div>
+<!-- Two-Column Fields (PIN & Access Key) -->
+<div class="grid grid-cols-2 gap-gutter">
+<div class="space-y-stack-sm">
+<label class="font-label-caps text-label-caps text-on-surface-variant block uppercase">PIN (4 Dígitos)</label>
+<div class="relative flex items-center bg-void border border-outline-variant focus-within:border-primary-container neon-border-glow transition-all rounded">
+<input class="w-full bg-transparent border-none focus:ring-0 py-3 px-4 text-center text-on-surface placeholder:text-outline/50 font-data-point tracking-widest" maxlength="4" placeholder="0000" type="text"/>
+</div>
+</div>
+<div class="space-y-stack-sm">
+<label class="font-label-caps text-label-caps text-on-surface-variant block uppercase">Llave de Acceso</label>
+<div class="relative flex items-center bg-void border border-outline-variant focus-within:border-primary-container neon-border-glow transition-all rounded">
+<input class="w-full bg-transparent border-none focus:ring-0 py-3 px-4 text-on-surface placeholder:text-outline/50 font-data-point uppercase" placeholder="K-992" type="text"/>
+</div>
+</div>
+</div>
+<div class="pt-stack-md">
+<button class="w-full bg-primary-container text-void font-headline-md py-4 rounded border-none hover:brightness-110 active:scale-[0.98] transition-all shadow-[0_0_20px_rgba(57,255,20,0.4)] uppercase" type="submit">
+                            REGISTRARSE
+                        </button>
+</div>
+</form>
+<div class="mt-stack-lg pt-stack-lg border-t border-outline-variant text-center">
+<p class="font-body-md text-on-surface-variant">
+                        ¿Ya tienes una cuenta? 
+                        <a class="text-primary-container font-bold hover:underline ml-1" href="#">INICIAR SESIÓN</a>
+</p>
+</div>
+</div>
+<!-- Background Decorative Image (Asymmetric Layout element) -->
+<div class="mt-section-gap relative h-48 rounded-xl overflow-hidden border border-outline-variant opacity-60">
+<img alt="Gym Atmosphere" class="w-full h-full object-cover grayscale brightness-50" data-alt="A cinematic, low-angle shot of a high-intensity underground gym. The scene features heavy iron weights and functional training racks silhouetted against dark, moody walls. Sharp neon green LED light strips cut through the shadows, reflecting off metallic surfaces to create a high-contrast cyber-minimalist aesthetic. The atmosphere is gritty, professional, and focused on peak performance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5JAvm9fObnqtp4sebFBGVHzOXyQ_Gobzne96TOYEAfaHzICVq7SYXoB2dSOHrUMUvpbcBmBuGcgJgU6BCndKwqAP6u-z_4ogFP2pMoTAA1Qy_NpIFFjS-ubIsBq2COM5viXf9bzlkR3vz31CNA72aeLWrxzNfoES2spb6A92dz610lBMVbEoQbzRx4aZVOb7uw552zpcndzWc7ZOsxZIr_hH4BWB83AaAqJZgZde-g7tA5dD8uepKDln_gge8_gw6PMyd-jObAQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<span class="font-label-caps text-label-caps text-primary-container bg-surface-container-highest px-2 py-1 rounded">ESTATUS: SISTEMA ACTIVO</span>
+</div>
+</div>
+<!-- Footer Small Print -->
+<div class="mt-stack-lg text-center">
+<p class="text-[10px] text-outline uppercase tracking-widest leading-tight">
+                    Al registrarte aceptas nuestros <br/>
+<span class="text-on-surface">Términos de Servicio</span> y <span class="text-on-surface">Política de Privacidad</span>
+</p>
+</div>
+</div>
+</main>
+<!-- Semantic Shell Suppression: No BottomNavBar on Registration Screen -->
+</body></html>

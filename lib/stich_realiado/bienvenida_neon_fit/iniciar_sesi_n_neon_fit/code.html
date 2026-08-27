@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;family=Inter:wght@400;700&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#2d3828",
+                    "tertiary-fixed": "#e4e2e1",
+                    "on-surface-variant": "#baccb0",
+                    "primary-fixed": "#79ff5b",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "surface-tint": "#2ae500",
+                    "surface-dim": "#0c1609",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "on-background": "#dae6d0",
+                    "inverse-surface": "#dae6d0",
+                    "primary-fixed-dim": "#2ae500",
+                    "inverse-on-surface": "#293324",
+                    "secondary-container": "#474746",
+                    "outline": "#85967c",
+                    "surface-bright": "#323c2d",
+                    "on-tertiary": "#303030",
+                    "secondary-fixed": "#e5e2e1",
+                    "secondary": "#c8c6c5",
+                    "on-primary-fixed": "#022100",
+                    "tertiary-container": "#dfdddc",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary-container": "#b7b5b4",
+                    "on-secondary": "#313030",
+                    "primary": "#efffe3",
+                    "on-secondary-fixed-variant": "#474746",
+                    "error": "#ffb4ab",
+                    "surface": "#0c1609",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "tertiary": "#fcf9f9",
+                    "on-primary": "#053900",
+                    "surface-container-low": "#141e11",
+                    "on-primary-fixed-variant": "#095300",
+                    "background": "#0c1609",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "surface-container-lowest": "#071105",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "outline-variant": "#3c4b35",
+                    "surface-container": "#182214",
+                    "on-error": "#690005",
+                    "primary-container": "#39ff14",
+                    "on-surface": "#dae6d0",
+                    "error-container": "#93000a",
+                    "inverse-primary": "#106e00",
+                    "surface-container-high": "#222d1e",
+                    "on-primary-container": "#107100",
+                    "on-tertiary-container": "#626161",
+                    "surface-variant": "#2d3828"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "section-gap": "40px",
+                    "container-margin": "20px",
+                    "stack-md": "12px",
+                    "stack-sm": "4px",
+                    "stack-lg": "24px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "label-caps": ["Space Grotesk"],
+                    "display-lg": ["Montserrat"],
+                    "data-point": ["Space Grotesk"],
+                    "headline-md": ["Montserrat"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "data-point": ["20px", {"lineHeight": "1", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #000000;
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.3);
+        }
+        .neon-glow-btn:active {
+            box-shadow: 0 0 25px rgba(57, 255, 20, 0.6);
+            transform: scale(0.98);
+        }
+        .input-focus-glow:focus {
+            box-shadow: inset 0 0 8px rgba(57, 255, 20, 0.1), 0 0 5px rgba(57, 255, 20, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col items-center justify-center font-body-md">
+<!-- Top AppBar Style Header for Brand Identity -->
+<header class="fixed top-0 w-full z-50 flex justify-center items-center h-16 border-b border-outline-variant bg-surface">
+<h1 class="font-headline-lg text-headline-lg-mobile italic tracking-tighter text-primary-container">NEON FIT</h1>
+</header>
+<main class="w-full max-w-md px-container-margin flex flex-col items-center pt-24 pb-12">
+<!-- Hero Image Branding -->
+<div class="w-full h-48 mb-stack-lg rounded-xl overflow-hidden border border-outline-variant relative">
+<img alt="High-intensity gym environment" class="w-full h-full object-cover opacity-60" data-alt="A cinematic, high-contrast photograph of a modern underground strength lab gym. The atmosphere is dark and intense, illuminated only by vibrant green neon light strips along the ceiling and walls. Heavy duty black iron weights and power racks are visible in the background, creating a professional and aggressive fitness aesthetic. The scene is moody, sharp, and technologically focused, emphasizing a no-excuses training culture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTjIS00WTjTu6t6jPpmjs4en1mgH6mMDgcSBEtmyi5kETVa3hHbrXw0I8D1agxrUUwrCZrtUernYCJZCzzsulHEDzgM8SDAp-r9gwmGM1lyJRejW9ff6BEkkEnJo-s8HHf7is-2IWOezQBF0vhTVJPTQFyOQLSjllmp6rDLmu607TaM66o5fHbXTrxcOV-3IjyCoiFEKPXJmq11UOceaFZ5r-OSnPFxfT-_TmMmD3Mj-HuSbF8J153j1txkcpaCph3lz8GOBbfSA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
+</div>
+<div class="w-full bg-surface-container border border-outline-variant p-gutter rounded-lg neon-glow">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg text-center">INICIAR SESIÓN</h2>
+<form class="space-y-stack-lg">
+<!-- User Input -->
+<div class="space-y-stack-sm">
+<label class="font-label-caps text-label-caps text-on-surface-variant block" for="username">USUARIO</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">person</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface p-3 pl-10 rounded-DEFAULT focus:outline-none focus:border-primary-container input-focus-glow transition-all font-body-md placeholder:text-outline" id="username" placeholder="Tu usuario de atleta" type="text"/>
+</div>
+</div>
+<!-- Password Input -->
+<div class="space-y-stack-sm">
+<label class="font-label-caps text-label-caps text-on-surface-variant block" for="password">CONTRASEÑA</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">lock</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface p-3 pl-10 rounded-DEFAULT focus:outline-none focus:border-primary-container input-focus-glow transition-all font-body-md placeholder:text-outline" id="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<!-- Forgot Password -->
+<div class="flex justify-end">
+<a class="font-label-caps text-label-caps text-primary-container hover:underline tracking-wider" href="#">¿OLVIDASTE TU CONTRASEÑA?</a>
+</div>
+<!-- Login Button -->
+<button class="w-full py-4 bg-primary-container text-on-primary-container font-headline-md text-headline-md rounded-DEFAULT neon-glow-btn transition-all uppercase flex justify-center items-center gap-2" type="submit">
+                    ENTRAR
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</button>
+</form>
+</div>
+<!-- Create Account Link -->
+<div class="mt-stack-lg text-center">
+<p class="font-body-md text-on-surface-variant">
+                ¿No tienes una cuenta? 
+                <a class="text-primary-container font-bold hover:underline ml-1" href="#">CREAR CUENTA</a>
+</p>
+</div>
+<!-- Social Auth Option -->
+<div class="mt-section-gap w-full">
+<div class="flex items-center gap-unit mb-stack-lg">
+<div class="h-[1px] flex-grow bg-outline-variant"></div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">O CONTINUAR CON</span>
+<div class="h-[1px] flex-grow bg-outline-variant"></div>
+</div>
+<div class="grid grid-cols-2 gap-gutter">
+<button class="flex items-center justify-center gap-2 p-3 border border-outline-variant bg-surface-container-low hover:bg-surface-container-high transition-colors rounded-DEFAULT">
+<span class="material-symbols-outlined text-on-surface">google</span>
+<span class="font-label-caps text-label-caps">GOOGLE</span>
+</button>
+<button class="flex items-center justify-center gap-2 p-3 border border-outline-variant bg-surface-container-low hover:bg-surface-container-high transition-colors rounded-DEFAULT">
+<span class="material-symbols-outlined text-on-surface">ios</span>
+<span class="font-label-caps text-label-caps">APPLE</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Footer Identity -->
+<footer class="mt-auto pb-10 text-center px-container-margin">
+<p class="font-label-caps text-label-caps text-on-surface-variant opacity-50">PRECISION TRACKING · PEAK PERFORMANCE · © 2024</p>
+</footer>
+</body></html>

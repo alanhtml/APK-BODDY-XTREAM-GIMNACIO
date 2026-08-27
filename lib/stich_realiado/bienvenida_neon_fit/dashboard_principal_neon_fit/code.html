@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NEON FIT | Performance Lab</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;family=Inter:wght@400;700&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+        body {
+            background-color: #000000;
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.2);
+        }
+        .active-glow {
+            box-shadow: 0 0 20px rgba(57, 255, 20, 0.4);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-container": "#107100",
+                      "error": "#ffb4ab",
+                      "on-secondary-container": "#b7b5b4",
+                      "on-tertiary-fixed": "#1b1c1c",
+                      "tertiary-fixed": "#e4e2e1",
+                      "surface-container-low": "#141e11",
+                      "on-secondary": "#313030",
+                      "tertiary-container": "#dfdddc",
+                      "on-surface": "#dae6d0",
+                      "on-background": "#dae6d0",
+                      "on-surface-variant": "#baccb0",
+                      "surface": "#0c1609",
+                      "inverse-on-surface": "#293324",
+                      "secondary": "#c8c6c5",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "on-primary-fixed": "#022100",
+                      "on-secondary-fixed-variant": "#474746",
+                      "surface-container-lowest": "#071105",
+                      "surface-container-highest": "#2d3828",
+                      "surface-bright": "#323c2d",
+                      "background": "#0c1609",
+                      "on-primary": "#053900",
+                      "surface-variant": "#2d3828",
+                      "surface-container": "#182214",
+                      "on-error": "#690005",
+                      "tertiary": "#fcf9f9",
+                      "surface-dim": "#0c1609",
+                      "on-primary-fixed-variant": "#095300",
+                      "outline-variant": "#3c4b35",
+                      "primary": "#efffe3",
+                      "on-secondary-fixed": "#1c1b1b",
+                      "inverse-surface": "#dae6d0",
+                      "error-container": "#93000a",
+                      "outline": "#85967c",
+                      "secondary-container": "#474746",
+                      "on-tertiary": "#303030",
+                      "inverse-primary": "#106e00",
+                      "secondary-fixed-dim": "#c8c6c5",
+                      "primary-container": "#39ff14",
+                      "surface-tint": "#2ae500",
+                      "secondary-fixed": "#e5e2e1",
+                      "primary-fixed-dim": "#2ae500",
+                      "tertiary-fixed-dim": "#c8c6c6",
+                      "on-error-container": "#ffdad6",
+                      "on-tertiary-container": "#626161",
+                      "surface-container-high": "#222d1e",
+                      "primary-fixed": "#79ff5b"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "stack-sm": "4px",
+                      "unit": "8px",
+                      "section-gap": "40px",
+                      "stack-lg": "24px",
+                      "container-margin": "20px",
+                      "stack-md": "12px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["Montserrat"],
+                      "body-md": ["Inter"],
+                      "display-lg": ["Montserrat"],
+                      "data-point": ["Space Grotesk"],
+                      "headline-lg": ["Montserrat"],
+                      "headline-md": ["Montserrat"],
+                      "label-caps": ["Space Grotesk"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                      "data-point": ["20px", {"lineHeight": "1", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-black text-on-surface font-body-md min-h-screen">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant flex justify-between items-center px-container-margin h-16 w-full max-w-full">
+<div class="flex items-center gap-stack-md">
+<span class="material-symbols-outlined text-primary-container cursor-pointer hover:bg-surface-container-high transition-colors p-unit rounded" data-icon="menu">menu</span>
+<span class="font-headline-lg text-headline-lg-mobile italic tracking-tighter text-primary-container">NEON FIT</span>
+</div>
+<div class="flex items-center gap-stack-md">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:bg-surface-container-high transition-colors p-unit rounded" data-icon="notifications">notifications</span>
+<div class="w-8 h-8 rounded bg-surface-container-highest border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container text-[20px]" data-icon="person">person</span>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-container-margin max-w-5xl mx-auto space-y-stack-lg">
+<!-- Welcome Section -->
+<section class="space-y-stack-sm">
+<h1 class="font-headline-lg text-headline-lg text-white">COMMANDER, <span class="text-primary-container">ACTIVE</span>.</h1>
+<p class="font-body-lg text-on-surface-variant">Your systems are optimal. Ready for today's burn?</p>
+</section>
+<!-- Daily Activity Overview (Bento Style) -->
+<div class="grid grid-cols-2 md:grid-cols-3 gap-gutter">
+<div class="bg-[#1A1A1A] border border-[#2D2D2D] p-stack-lg flex flex-col justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant">STEPS</span>
+<div class="mt-stack-md">
+<span class="font-display-lg text-display-lg text-primary-container block">9,421</span>
+<div class="w-full h-1 bg-[#2D2D2D] mt-unit">
+<div class="h-full bg-primary-container w-[75%] neon-glow"></div>
+</div>
+</div>
+</div>
+<div class="bg-[#1A1A1A] border border-[#2D2D2D] p-stack-lg flex flex-col justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant">CALORIES</span>
+<div class="mt-stack-md">
+<span class="font-display-lg text-display-lg text-white block">1,840</span>
+<span class="font-label-caps text-label-caps text-primary-container">KCAL BURNED</span>
+</div>
+</div>
+<div class="bg-[#1A1A1A] border border-[#2D2D2D] p-stack-lg flex flex-col justify-between col-span-2 md:col-span-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant">ACTIVE TIME</span>
+<div class="mt-stack-md flex items-end gap-stack-sm">
+<span class="font-display-lg text-display-lg text-white">42</span>
+<span class="font-headline-md text-headline-md text-primary-container pb-unit">MIN</span>
+</div>
+</div>
+</div>
+<!-- Featured Workout Card -->
+<section class="space-y-stack-md">
+<div class="flex justify-between items-center">
+<h2 class="font-headline-md text-headline-md text-white">TODAY'S MISSION</h2>
+<span class="font-label-caps text-label-caps text-primary-container cursor-pointer hover:underline">VIEW ALL</span>
+</div>
+<div class="relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent z-10"></div>
+<img alt="Workout" class="w-full h-64 object-cover grayscale brightness-50 group-hover:scale-105 transition-transform duration-500" data-alt="A gritty high-contrast photography of a muscular athlete lifting heavy iron chains in an industrial gym setting. The atmosphere is dark and moody, lit primarily by sharp neon green lasers that cut through floating chalk dust in the air. The visual style is cinematic and aggressive, emphasizing raw power and digital precision with a focus on deep blacks and vibrant radioactive green highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnyJ7e-L_K0jY5iGka2c3PeIgOA_Jnvv46LsWJlRJTSXnRqxp5IQVClQc7mR1IiJUYZi2mMZsF-dGr0BxmkOD5UKATWkbHBFIijV-NDc2HDAuF89V-C-nqRaILDUkFRHsg-B9BmRyP15_cVLSGeSKQznygdwpxvs2poOhCnJkgK_vlr37XMXEHMpoQG_c8mKSTpMkMEhRswPugywIq5XnNCl7CJKqkKpX-NK5VDofbUwBlEbAPzirixdZUllQQBibol_DOV8hqgQ"/>
+<div class="absolute bottom-0 left-0 p-stack-lg z-20 w-full flex justify-between items-end">
+<div class="space-y-stack-sm">
+<div class="flex gap-stack-sm">
+<span class="bg-primary-container text-black font-label-caps text-[10px] px-unit py-0.5 rounded-sm">HYPERTROPHY</span>
+<span class="bg-[#2D2D2D] text-white font-label-caps text-[10px] px-unit py-0.5 rounded-sm">60 MIN</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-white">UPPER BODY CRUSH</h3>
+</div>
+<button class="bg-primary-container text-black px-stack-lg py-stack-md font-label-caps text-label-caps active:scale-95 transition-all active-glow">
+                        START SESSION
+                    </button>
+</div>
+</div>
+</section>
+<!-- Quick Access Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Nutrition Card -->
+<div class="bg-[#1A1A1A] border border-[#2D2D2D] p-stack-lg space-y-stack-md">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-unit">
+<span class="material-symbols-outlined text-primary-container" data-icon="restaurant">restaurant</span>
+<h3 class="font-headline-md text-headline-md text-white">NUTRITION</h3>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">MACRO GOAL</span>
+</div>
+<div class="space-y-stack-sm">
+<div class="flex justify-between items-end">
+<span class="font-body-md text-white">PROTEIN</span>
+<span class="font-data-point text-data-point text-primary-container">160g / 200g</span>
+</div>
+<div class="w-full h-2 bg-[#2D2D2D]">
+<div class="h-full bg-primary-container w-[80%] neon-glow"></div>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic">Next: Post-Workout Shake (30g Protein)</p>
+</div>
+<!-- Membership Card -->
+<div class="bg-[#1A1A1A] border border-[#2D2D2D] p-stack-lg flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-white">MEMBERSHIP</h3>
+<span class="font-label-caps text-label-caps text-primary-container">ELITE STATUS</span>
+</div>
+<span class="material-symbols-outlined text-primary-container text-4xl" data-icon="verified" data-weight="fill">verified</span>
+</div>
+<div class="mt-stack-lg pt-stack-lg border-t border-[#2D2D2D] flex justify-between items-center">
+<span class="font-body-md text-on-surface-variant">Renew in 12 days</span>
+<button class="border border-primary-container text-primary-container px-stack-md py-unit font-label-caps text-label-caps hover:bg-primary-container/10 transition-colors">
+                        MANAGE
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar Shell -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface-container border-t border-outline-variant flex justify-around items-center h-20 px-gutter pb-safe"><!-- Home Active -->
+<a class="flex flex-col items-center justify-center text-primary-container border-t-2 border-primary-container pt-unit w-1/5" href="#">
+<span class="material-symbols-outlined" data-icon="home" data-weight="fill">home</span>
+<span class="font-label-caps text-label-caps mt-1">HOME</span>
+</a>
+<!-- Workouts Inactive -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-unit w-1/5 hover:text-primary transition-all active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+<span class="font-label-caps text-label-caps mt-1">WORKOUTS</span>
+</a>
+<!-- Progress Inactive -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-unit w-1/5 hover:text-primary transition-all active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+<span class="font-label-caps text-label-caps mt-1">PROGRESS</span>
+</a>
+<!-- Classes Inactive -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-unit w-1/5 hover:text-primary transition-all active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-caps text-label-caps mt-1">CLASSES</span>
+</a>
+<!-- Membership Inactive -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant pt-unit w-1/5 hover:text-primary transition-all active:opacity-80" href="#">
+<span class="material-symbols-outlined" data-icon="card_membership">card_membership</span>
+<span class="font-label-caps text-label-caps mt-1">MEMBERSHIP</span>
+</a></nav>
+</body></html>
